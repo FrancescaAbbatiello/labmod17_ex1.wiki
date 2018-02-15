@@ -85,7 +85,7 @@ Infine con Edit Poly ho estruso verso l’interno.
 !https://github.com/FrancescaAbbatiello/labmod17_ex1/blob/master/img/tutorial/023.jpg!
 
 **Beccuccio**
-Per creare il beccuccio ho creato una Box e con Connect l’ho diviso in 9 facce interne. 
+Per creare il beccuccio ho creato una Box e con Connect l’ho divisa in modo da ottenere 9 facce interne. 
 
 !https://github.com/FrancescaAbbatiello/labmod17_ex1/blob/master/img/tutorial/024.jpg!
 
